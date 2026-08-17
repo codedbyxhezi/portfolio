@@ -1,0 +1,746 @@
+/* ==========================================================
+   DESIGN SYSTEM
+========================================================== */
+
+:root {
+  /* ======================================================
+     BRAND
+  ====================================================== */
+
+  --white: #ffffff;
+  --black: #000000;
+
+  --gold: #d4a017;
+  --gold-hover: #e0ad22;
+  --gold-active: #bb8b0c;
+
+  --gold-soft: rgba(212, 160, 23, 0.12);
+  --gold-medium: rgba(212, 160, 23, 0.22);
+  --gold-border: rgba(212, 160, 23, 0.48);
+
+
+  /* ======================================================
+     MAIN COLORS
+  ====================================================== */
+
+  --bg: #f3f3f3;
+  --bg-soft: #eeeeee;
+
+  --surface: #f3f3f3;
+  --surface-light: #ffffff;
+  --surface-dark: #e8e8e8;
+
+
+  /* ======================================================
+     TEXT
+  ====================================================== */
+
+  --text: #000000;
+
+  --text-soft:
+    rgba(0, 0, 0, 0.76);
+
+  --text-muted:
+    rgba(0, 0, 0, 0.58);
+
+  --text-subtle:
+    rgba(0, 0, 0, 0.38);
+
+
+  /* ======================================================
+     BORDERS
+  ====================================================== */
+
+  --border:
+    rgba(0, 0, 0, 0.065);
+
+  --border-medium:
+    rgba(0, 0, 0, 0.1);
+
+  --border-strong:
+    rgba(0, 0, 0, 0.16);
+
+
+  /* ======================================================
+     TYPOGRAPHY
+  ====================================================== */
+
+  --font-heading:
+    "Manrope",
+    sans-serif;
+
+  --font-body:
+    "Inter",
+    sans-serif;
+
+
+  /* ======================================================
+     LAYOUT
+  ====================================================== */
+
+  --container: 1600px;
+
+  --page-gutter: 84px;
+
+  --section-xl: 144px;
+  --section-lg: 120px;
+  --section-md: 96px;
+  --section-sm: 72px;
+
+
+  /* ======================================================
+     RADIUS
+  ====================================================== */
+
+  --radius-xs: 8px;
+  --radius-sm: 13px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 38px;
+  --radius-round: 999px;
+
+
+  /* ======================================================
+     LIGHT NEUMORPHISM
+  ====================================================== */
+
+  --neo-raised:
+    12px 12px 28px rgba(184, 184, 184, 0.62),
+    -12px -12px 28px rgba(255, 255, 255, 0.96);
+
+  --neo-raised-medium:
+    8px 8px 18px rgba(184, 184, 184, 0.58),
+    -8px -8px 18px rgba(255, 255, 255, 0.94);
+
+  --neo-raised-soft:
+    5px 5px 12px rgba(184, 184, 184, 0.55),
+    -5px -5px 12px rgba(255, 255, 255, 0.92);
+
+
+  /* ======================================================
+     INSET NEUMORPHISM
+  ====================================================== */
+
+  --neo-inset:
+    inset 8px 8px 18px rgba(184, 184, 184, 0.58),
+    inset -8px -8px 18px rgba(255, 255, 255, 0.94);
+
+  --neo-inset-medium:
+    inset 5px 5px 12px rgba(184, 184, 184, 0.54),
+    inset -5px -5px 12px rgba(255, 255, 255, 0.92);
+
+  --neo-inset-soft:
+    inset 3px 3px 8px rgba(184, 184, 184, 0.5),
+    inset -3px -3px 8px rgba(255, 255, 255, 0.9);
+
+
+  /* ======================================================
+     GOLD BUTTON NEUMORPHISM
+  ====================================================== */
+
+  --neo-gold-raised:
+    7px 7px 16px rgba(164, 164, 164, 0.52),
+    -6px -6px 15px rgba(255, 255, 255, 0.95),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+
+  --neo-gold-raised-hover:
+    9px 9px 20px rgba(164, 164, 164, 0.56),
+    -7px -7px 17px rgba(255, 255, 255, 0.96);
+
+  --neo-gold-inset:
+    inset 5px 5px 11px rgba(130, 95, 5, 0.24),
+    inset -4px -4px 10px rgba(255, 255, 255, 0.24);
+
+
+  /* ======================================================
+     COMPATIBILITY
+
+     Falls ältere Komponenten noch diese Variablen benutzen.
+  ====================================================== */
+
+  --neo-light-raised:
+    var(--neo-raised);
+
+  --neo-light-raised-soft:
+    var(--neo-raised-soft);
+
+  --neo-light-inset:
+    var(--neo-inset);
+
+  --neo-dark-raised:
+    var(--neo-raised);
+
+  --neo-dark-raised-medium:
+    var(--neo-raised-medium);
+
+  --neo-dark-raised-soft:
+    var(--neo-raised-soft);
+
+  --neo-dark-inset:
+    var(--neo-inset);
+
+  --neo-dark-inset-medium:
+    var(--neo-inset-medium);
+
+  --neo-dark-inset-soft:
+    var(--neo-inset-soft);
+
+
+  /* ======================================================
+     FOCUS
+  ====================================================== */
+
+  --focus: #6d5000;
+  --focus-on-dark: #f0c448;
+}
+
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+html {
+  margin: 0;
+  padding: 0;
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  scroll-padding-top: 110px;
+
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  overflow-x: clip;
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  font-family: var(--font-body);
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  letter-spacing: -0.01em;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote {
+  margin-top: 0;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: inherit;
+
+  font-family: var(--font-heading);
+
+  text-wrap: balance;
+}
+
+
+p {
+  text-wrap: pretty;
+}
+
+
+/* ==========================================================
+   LINKS
+========================================================== */
+
+a {
+  color: inherit;
+
+  text-decoration-skip-ink: auto;
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ==========================================================
+   CONTROLS
+========================================================== */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+button {
+  color: inherit;
+}
+
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+
+/* ==========================================================
+   MEDIA
+========================================================== */
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+
+  max-width: 100%;
+}
+
+
+img {
+  height: auto;
+}
+
+
+/* ==========================================================
+   SELECTION
+========================================================== */
+
+::selection {
+  background: var(--gold);
+
+  color: var(--black);
+}
+
+
+::-moz-selection {
+  background: var(--gold);
+
+  color: var(--black);
+}
+
+
+/* ==========================================================
+   FOCUS
+========================================================== */
+
+:where(
+  a,
+  button,
+  input,
+  textarea,
+  select,
+  summary,
+  [tabindex]
+):focus-visible {
+  outline:
+    3px solid
+    var(--focus);
+
+  outline-offset: 5px;
+}
+
+
+/* ==========================================================
+   SECTION ANCHORS
+========================================================== */
+
+section[id] {
+  scroll-margin-top: 110px;
+}
+
+
+/* ==========================================================
+   GLOBAL CONTAINER
+========================================================== */
+
+.site-container {
+  width:
+    min(
+      calc(
+        100% -
+        (var(--page-gutter) * 2)
+      ),
+      var(--container)
+    );
+
+  margin-inline: auto;
+}
+
+
+/* ==========================================================
+   NEUMORPHIC SURFACE
+========================================================== */
+
+.neo-surface {
+  border:
+    1px solid
+    var(--border);
+
+  background:
+    var(--surface);
+
+  box-shadow:
+    var(--neo-raised);
+}
+
+
+/* ==========================================================
+   NEUMORPHIC INSET
+========================================================== */
+
+.neo-inset {
+  border:
+    1px solid
+    var(--border);
+
+  background:
+    var(--surface);
+
+  box-shadow:
+    var(--neo-inset);
+}
+
+
+/* ==========================================================
+   GOLD BUTTON
+========================================================== */
+
+.gold-button {
+  min-height: 54px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  padding:
+    0
+    22px;
+
+  border:
+    1px solid
+    rgba(0, 0, 0, 0.08);
+
+  border-radius:
+    var(--radius-sm);
+
+  background:
+    var(--gold);
+
+  color:
+    var(--black);
+
+  box-shadow:
+    var(--neo-gold-raised);
+
+  font-size:
+    0.72rem;
+
+  font-weight:
+    900;
+
+  line-height: 1;
+
+  letter-spacing:
+    0.07em;
+
+  text-decoration: none;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+
+.gold-button:hover {
+  background:
+    var(--gold-hover);
+
+  box-shadow:
+    var(--neo-gold-raised-hover);
+
+  transform:
+    translateY(-2px);
+}
+
+
+.gold-button:active {
+  background:
+    var(--gold-active);
+
+  box-shadow:
+    var(--neo-gold-inset);
+
+  transform:
+    translateY(0);
+}
+
+
+/* ==========================================================
+   SECONDARY NEUMORPHIC BUTTON
+========================================================== */
+
+.neo-button {
+  min-height: 54px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  padding:
+    0
+    22px;
+
+  border:
+    1px solid
+    var(--border);
+
+  border-radius:
+    var(--radius-sm);
+
+  background:
+    var(--surface);
+
+  color:
+    var(--black);
+
+  box-shadow:
+    var(--neo-raised-soft);
+
+  font-size:
+    0.72rem;
+
+  font-weight:
+    800;
+
+  line-height: 1;
+
+  letter-spacing:
+    0.06em;
+
+  text-decoration: none;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  transition:
+    color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+
+.neo-button:hover {
+  color:
+    #715300;
+
+  box-shadow:
+    var(--neo-raised-medium);
+
+  transform:
+    translateY(-2px);
+}
+
+
+.neo-button:active {
+  transform:
+    translateY(0);
+
+  box-shadow:
+    var(--neo-inset-medium);
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 1100px) {
+  :root {
+    --page-gutter: 48px;
+
+    --section-xl: 120px;
+    --section-lg: 100px;
+    --section-md: 84px;
+  }
+
+
+  html {
+    scroll-padding-top: 96px;
+  }
+
+
+  section[id] {
+    scroll-margin-top: 96px;
+  }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 650px) {
+  :root {
+    --page-gutter: 20px;
+
+    --section-xl: 92px;
+    --section-lg: 82px;
+    --section-md: 72px;
+    --section-sm: 62px;
+
+    --neo-raised:
+      8px 8px 19px rgba(184, 184, 184, 0.58),
+      -8px -8px 19px rgba(255, 255, 255, 0.94);
+
+    --neo-gold-raised:
+      6px 6px 14px rgba(170, 170, 170, 0.52),
+      -5px -5px 13px rgba(255, 255, 255, 0.94);
+  }
+
+
+  html {
+    scroll-padding-top: 88px;
+  }
+
+
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+
+/* ==========================================================
+   SMOOTH SCROLL
+========================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+
+  *,
+  *::before,
+  *::after {
+    animation-duration:
+      0.01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+
+    scroll-behavior:
+      auto !important;
+
+    transition-duration:
+      0.01ms !important;
+  }
+}
+
+
+/* ==========================================================
+   HIGH CONTRAST
+========================================================== */
+
+@media (forced-colors: active) {
+  :root {
+    --focus: Highlight;
+  }
+
+
+  .neo-surface,
+  .neo-inset,
+  .gold-button,
+  .neo-button {
+    border:
+      1px solid
+      CanvasText;
+
+    box-shadow: none;
+  }
+
+
+  .gold-button {
+    background:
+      ButtonFace;
+
+    color:
+      ButtonText;
+  }
+
+
+  :where(
+    a,
+    button,
+    input,
+    textarea,
+    select,
+    summary,
+    [tabindex]
+  ):focus-visible {
+    outline:
+      3px solid
+      Highlight;
+  }
+}
